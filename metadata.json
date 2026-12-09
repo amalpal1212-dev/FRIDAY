@@ -1,0 +1,6 @@
+{
+  "name": "FRIDAY",
+  "description": "Bilingual English and Bengali AI assistant with text chat, voice input, spoken replies, and persistent chat history.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
